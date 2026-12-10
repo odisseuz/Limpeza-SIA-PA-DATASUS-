@@ -68,6 +68,4 @@ Verifica se as tabelas de domínio já existem localmente. Se não, realiza o do
 
 ---
 
-
----
 *Desenvolvido com muito café e MPB* ☕🎶
